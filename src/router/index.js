@@ -3,11 +3,11 @@ import LeaguesPage from '../views/LeaguesPage.vue'
 import MatchesPage from '../views/MatchesPage.vue'
 
 const routes = [
-{ path: '/', component: LeaguesPage },
-{ path: '/match/:id', component: MatchesPage }
+  { path: '/', component: LeaguesPage },
+  { path: '/match/:id', component: MatchesPage }
 ]
 
 export default createRouter({
-history: createWebHistory(),
-routes
+  history: createWebHistory(),
+  routes
 })

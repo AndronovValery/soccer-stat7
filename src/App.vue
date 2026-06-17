@@ -1,18 +1,9 @@
 <template>
   <v-app>
-    <v-app-bar
-      app
-      color="primary"
-      dark
-    >
+    <v-app-bar app color="primary" dark>
       <v-app-bar-title>SoccerStat ⚽</v-app-bar-title>
       <v-spacer />
-      <v-btn
-        to="/"
-        text
-      >
-        Лиги
-      </v-btn>
+      <v-btn to="/" text> Лиги </v-btn>
     </v-app-bar>
     <v-main>
       <v-container fluid>
