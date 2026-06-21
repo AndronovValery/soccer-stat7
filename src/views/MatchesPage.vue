@@ -80,6 +80,7 @@
       <v-data-table
         :headers="headers"
         :items="filteredMatches"
+        class="my-table"
       >
         <template #item.date="{ item }">
           {{ formatDate(item.date) }}
@@ -164,8 +165,8 @@ const filteredMatches = computed(() => {
   if (search.value) {
     const query = search.value.toLowerCase()
     result = result.filter(m =>
-      m.home_team.toLowerCase().includes(query) ||
-      m.away_team.toLowerCase().includes(query)
+      m.home_team.toLowerCase().startsWith(query) ||
+      m.away_team.toLowerCase().startsWith(query)
     )
   }
 
@@ -193,5 +194,15 @@ onMounted(() => {
 })
 
 </script>
+
+<style scoped>
+.my-table :deep(thead th) {
+  background-color: #33ff99 ; 
+  color: #000000 ;            
+}
+.my-table :deep(tbody tr:nth-child(even)) {
+  background-color: #fafafa;       
+}
+</style>
 
 

@@ -10,16 +10,11 @@ export default createVuetify({
     themes: {
       light: {
         colors: {
-          primary: '#1867C0', // Основной цвет
+          primary: '#33aaff', // Основной цвет
           secondary: '#5CBBF6', // Второстепенный цвет
+          background: '#f4f6f9',    // Сероватый фон для всего приложения v-main
         }
       }
-      // dark: {
-      // colors: {
-      // primary: '#42b983', // Основной цвет для темной темы
-      // background: '#1e1e1e', // Цвет фона для темной темы
-      // }
-      // }
     }
   }
 })
